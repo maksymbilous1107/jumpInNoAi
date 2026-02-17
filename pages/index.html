@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="styles.css">
+	<title>JumpIn</title>
+	<script src="login.js"></script>
+</head>
+
+<body>
+<div>
+<main>
+	<h1>JUMPiN</h1>
+	<p id="result">Please sign in below</p>
+	<form id="loginForm" action='/login' method='post'>
+		<label>E-mail</label><br>
+		<input placeholder="mail@domain.com" name="email" type="email" id="email"><br>
+		<label>Password</label><br>
+		<input placeholder="Password123"name="password" type="password" id="password"><br>
+		<button type="submit">Enter</button><br>
+	</form>
+	<p>Don't have an account? <a href="./signup">Register here</a></p>
+</main>
+</div>
+</body>
+
+</html>

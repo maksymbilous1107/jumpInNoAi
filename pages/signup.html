@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="styles.css">
+	<title>JumpIn signup</title>
+</head>
+
+<body>
+<main>
+	<h1>Registration</h1>
+	<form action='/signup' method='post'>
+		<label>Name</label><br>
+		<input name="name" id="name" placeholder="John"><br>
+		<label>Surname</label><br>
+		<input name="surname" id="surname" placeholder="Smith"><br>
+		<label>Birthday</label><br>
+		<input name="birthday" id="birthday" type="date"><br>
+		<label>E-mail</label><br>
+		<input name="email" id="email" placeholder="mail@domain.com" type="email"><br>
+		<label>Phone number</label><br>
+		<input name="phone" id="phone" placeholder="+380123456789" type="tel"><br>
+		<label>Password</label><br>
+		<input name="password" id="password" placeholder="Password123" type="password"><br>
+		<button type="submit">Register</button><br>
+	</form>
+	<p>Already have an account? <a href="./">Sign in here</a></p>
+</main>
+</body>
+
+</html>
